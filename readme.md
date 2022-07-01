@@ -1,6 +1,6 @@
 # The Metapsy API 🚀
 
-It is possible to access Metapsy databases and their metadata using the Metapsy REST
+It is possible to access Metapsy databases and their metadata using the Metapsy
 [API](https://en.wikipedia.org/wiki/API). The API allows access to all database versions, including versions in the past. For a similar functionality in an R
 environment, see the [`metapsyData`](data.metapsy.org) package.
 
