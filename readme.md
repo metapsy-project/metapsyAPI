@@ -1,7 +1,21 @@
-# R API Tutorial (with docker!)
+# The Metapsy API
 
-This code is what was used in our blog posts on [using R to make an API](https://medium.com/@heathernolis/r-can-api-c184951a24a3) and [using R with docker](https://medium.com/@skyetetra/using-docker-to-deploy-an-r-plumber-api-863ccf91516d).
+It is possible to access Metapsy databases and their metadata using the Metapsy REST
+[API](https://en.wikipedia.org/wiki/API). The API allows access to all database versions, including versions in the past. For a similar functionality in an R
+environment, see the [`metapsyData`](data.metapsy.org) package.
 
-The three R files are used to create a simple API with the plumber R library. The dockerfile can be used to take the API and create a docker container with it.
 
-To run the API directly, run the `main.R` script (or deploy the container). Then go to http://127.0.0.1/predict_petal_length?petal_width=1 to run the model on a petal width of 1.
+## Accessing the API
+
+The API contains two HTTPS GET methods: `list_data` and `get_data`.
+
+Via `list_data`, JSON object with all available databases can be accessed.
+
+The `get_data` method returns all data and metadata included in a database. To use
+this method, specify the following two parameters:
+
+- `shorthand`: The database [shorthand](https://docs.metapsy.org/databases/#shorthand).
+- `version`: The database [version](https://docs.metapsy.org/release/#versioning). Set to `latest` if the latest version should be retrieved.
+
+The API currently lives at [64.225.88.193/api](http://64.225.88.193/api).
+
