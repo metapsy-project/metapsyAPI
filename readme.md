@@ -1,4 +1,4 @@
-# The Metapsy API
+# The Metapsy API 🚀
 
 It is possible to access Metapsy databases and their metadata using the Metapsy REST
 [API](https://en.wikipedia.org/wiki/API). The API allows access to all database versions, including versions in the past. For a similar functionality in an R
@@ -17,5 +17,5 @@ this method, specify the following two parameters:
 - `shorthand`: The database [shorthand](https://docs.metapsy.org/databases/#shorthand).
 - `version`: The database [version](https://docs.metapsy.org/release/#versioning). Set to `latest` if the latest version should be retrieved.
 
-The API currently lives at [64.225.88.193/api](http://64.225.88.193/api).
+The API currently lives at [64.225.88.193/api](http://64.225.88.193).
 
