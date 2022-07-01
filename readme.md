@@ -17,5 +17,5 @@ this method, specify the following two parameters:
 - `shorthand`: The database [shorthand](https://docs.metapsy.org/databases/#shorthand).
 - `version`: The database [version](https://docs.metapsy.org/release/#versioning). Set to `latest` if the latest version should be retrieved.
 
-The API currently lives at [64.225.88.193/api](http://64.225.88.193).
+The API currently lives at [64.225.88.193/api](http://64.225.88.193). An example request would be `64.225.88.193/api/get_data?shorthand=template&version=latest`
 
