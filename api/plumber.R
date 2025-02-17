@@ -56,15 +56,14 @@ get_data = function(shorthand,
   metadata = paste0(
     "https://zenodo.org/api/deposit/depositions?",
     "access_token=Bounk4ySHPIYxrFMWN49jyenJZ1Uy6t",
-    "Bhico7tuZ3iW6cp1hJ3m9FIY6HcvX&all_versions=1"
+    "Bhico7tuZ3iW6cp1hJ3m9FIY6HcvX&all_versions=1&size=10000"
   ) %>% httr::GET() %>%
     {jsonlite::fromJSON(rawToChar(.[["content"]]))} %>%
     {.[.$conceptdoi == dataIndex[shorthand, "doi"],]}
-
   
   # Check version
   if (identical(version, "latest")){
-    version = metadata$metadata$version[1]
+    version = metadata$metadata$version %>% {.[!is.na(.)]} %>% {.[1]}
   } 
   
   
@@ -84,7 +83,7 @@ get_data = function(shorthand,
 
   # Collect metadata
   metadata %>%
-    {.[.$metadata$version == version,]} %>%
+    {.[.$metadata$version == version & !is.na(.$metadata$version),]} %>%
     with(.,{
       list(
         title = title, 
@@ -99,13 +98,7 @@ get_data = function(shorthand,
         github.repo.url = metadata$related_identifiers[[1]]$identifier,
         documentation.url = paste0("https://docs.metapsy.org/databases/",
                                    dataIndex[shorthand, "url"], "/"),
-        license = metadata$license,
-        variable.description = 
-          paste0("https://raw.githubusercontent.com/metapsy-project/",
-                 dataIndex[shorthand, "repo"], "/", version,
-                 "/metadata/variable_description.json") %>%
-          RCurl::getURL() %>%
-          jsonlite::fromJSON())
+        license = metadata$license)
     }) -> metadataList
   
   metapsyDatabase = list(data = data,
