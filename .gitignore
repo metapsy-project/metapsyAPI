@@ -4,3 +4,7 @@
 .RData
 .Ruserdata
 .httr-oauth
+node_modules
+.netlify
+.DS_Store
+.env

@@ -1,0 +1,10 @@
+[build]
+  command = "npm test"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# The function answers every request; the data files are shipped with it.
+[functions."api"]
+  included_files = ["data/**"]
