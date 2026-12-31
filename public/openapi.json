@@ -1,0 +1,265 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Metapsy API",
+    "version": "2.0.0",
+    "description": "Meta-analytic databases of trials on psychological interventions for mental health problems. Rows are effect sizes, not studies: one study can contribute several rows. When using the data, cite the database, its version and `version_doi`.",
+    "license": {
+      "name": "Open Data Commons Attribution License v1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    }
+  },
+  "externalDocs": {
+    "url": "https://docs.metapsy.org/r-packages/api/"
+  },
+  "servers": [
+    {
+      "url": "https://api.metapsy.dev"
+    }
+  ],
+  "paths": {
+    "/v2/list_data": {
+      "get": {
+        "operationId": "listData",
+        "summary": "List all databases with the metadata of their latest version",
+        "responses": {
+          "200": {
+            "description": "All databases",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/Database"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "versions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/get_data": {
+      "get": {
+        "operationId": "getData",
+        "summary": "Get the data and metadata of one database",
+        "parameters": [
+          {
+            "name": "shorthand",
+            "in": "query",
+            "description": "Shorthand of the database, as returned by list_data",
+            "schema": {
+              "type": "string"
+            },
+            "required": true,
+            "example": "depression-psyctr"
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "description": "Version number; the latest version if left out",
+            "schema": {
+              "type": "string"
+            },
+            "example": "24.0.2"
+          },
+          {
+            "name": "columns",
+            "in": "query",
+            "description": "Return only these columns, separated by commas",
+            "schema": {
+              "type": "string"
+            },
+            "example": "study,condition_arm1,condition_arm2,.g,.g_se"
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Response format",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ],
+              "default": "json"
+            }
+          },
+          {
+            "name": "filters",
+            "in": "query",
+            "description": "Any column of the database can be used as a parameter to keep only rows with this value, e.g. condition_arm1=cbt. Repeat a parameter to allow several values. Upper and lower case are treated alike.",
+            "style": "form",
+            "explode": true,
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "example": {
+              "condition_arm1": "cbt"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The data; missing values are null",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "metadata": {
+                      "allOf": [
+                        {
+                          "$ref": "#/components/schemas/Database"
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "rows": {
+                              "type": "integer"
+                            },
+                            "rows_total": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Wrong input, with an explanation in `error` and the possible values in `available`",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "available": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Wrong input, with an explanation in `error` and the possible values in `available`",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "available": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Database": {
+        "type": "object",
+        "properties": {
+          "shorthand": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "released": {
+            "type": "string"
+          },
+          "last_search": {
+            "type": "string",
+            "nullable": true
+          },
+          "studies": {
+            "type": "integer",
+            "nullable": true
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "database_doi": {
+            "type": "string"
+          },
+          "version_doi": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "license_url": {
+            "type": "string"
+          },
+          "documentation_url": {
+            "type": "string"
+          },
+          "github_url": {
+            "type": "string"
+          },
+          "download_url": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

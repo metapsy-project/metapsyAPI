@@ -1,0 +1,14 @@
+{
+  "name": "metapsy-api",
+  "version": "2.0.0",
+  "description": "The Metapsy API: all Metapsy databases and their metadata as JSON or CSV.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,2070 @@
+[
+ {
+  "shorthand": "adhd-psyctr",
+  "name": "ADHD: Behavioral Parent/Teacher Training",
+  "documentation": "https://docs.metapsy.org/databases/adhd-psyctr/",
+  "doi": "10.5281/zenodo.22663728",
+  "versions": [
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-adhd-psyctr: Version 26.0.0",
+    "released": "2026-09-08",
+    "lastSearch": "2020-05-13",
+    "studies": 32,
+    "doi": "10.5281/zenodo.22663729",
+    "authors": [
+     "Rianne Hornstra",
+     "Annabeth P. Groenman",
+     "Saskia van der Oord",
+     "Marjolein Luman",
+     "Tycho J. Dekkers",
+     "Lianne van der Veen-Mulders",
+     "Pieter J. Hoekstra",
+     "Constantina Psyllou ",
+     "Barbara J. van den Hoofdakker"
+    ],
+    "github": "https://github.com/metapsy-project/data-adhd-psyctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/22663729/files/metapsy-project%2Fdata-adhd-psyctr-26.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "bodily-distress-psyctr",
+  "name": "Bodily Distress: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/bodily-distress-psyctr/",
+  "doi": "10.5281/zenodo.17405019",
+  "versions": [
+   {
+    "version": "25.1.0",
+    "title": "metapsy-project/data-bodily-distress-psyctr: Version 25.1.0",
+    "released": "2026-02-27",
+    "lastSearch": "2025-01-08",
+    "studies": 72,
+    "doi": "10.5281/zenodo.18802031",
+    "authors": [
+     "Frederic Maas genannt Bermpohl",
+     "Alexandra Martin"
+    ],
+    "github": "https://github.com/metapsy-project/data-bodily-distress-psyctr/tree/25.1.0",
+    "zip": "https://zenodo.org/api/records/18802031/files/metapsy-project%2Fdata-bodily-distress-psyctr-25.1.0.zip/content"
+   },
+   {
+    "version": "25.0.1",
+    "title": "metapsy-project/data-bodily-distress-psyctr: Version 25.0.1",
+    "released": "2025-10-21",
+    "lastSearch": "2025-01-08",
+    "studies": 72,
+    "doi": "10.5281/zenodo.17406581",
+    "authors": [
+     "Frederic Maas genannt Bermpohl",
+     "Alexandra Martin"
+    ],
+    "github": "https://github.com/metapsy-project/data-bodily-distress-psyctr/tree/25.0.1",
+    "zip": "https://zenodo.org/api/records/17406581/files/metapsy-project%2Fdata-bodily-distress-psyctr-25.0.1.zip/content"
+   },
+   {
+    "version": "25.0.0",
+    "title": "metapsy-project/data-bodily-distress-psyctr: Version 25.0.0",
+    "released": "2025-10-21",
+    "lastSearch": "2025-01-08",
+    "studies": 72,
+    "doi": "10.5281/zenodo.17405020",
+    "authors": [
+     "Frederic Maas genannt Bermpohl",
+     "Alexandra Martin"
+    ],
+    "github": "https://github.com/metapsy-project/data-bodily-distress-psyctr/tree/25.0.0",
+    "zip": "https://zenodo.org/api/records/17405020/files/metapsy-project%2Fdata-bodily-distress-psyctr-25.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "borderline-psyctr",
+  "name": "Borderline Personality Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/borderline-psyctr/",
+  "doi": "10.5281/zenodo.10185551",
+  "versions": [
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-borderline-psyctr: Version 23.0.1",
+    "released": "2023-11-22",
+    "lastSearch": "2023-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.10185630",
+    "authors": [
+     "Kim Setkowski",
+     "Christina Palantza",
+     "Wouter van Ballegooijen",
+     "Renske Gilissen",
+     "Matthijs Oud",
+     "Ioana Cristea",
+     "Hisashi Noma",
+     "Toshi Furukawa",
+     "Arnoud Arntz",
+     "Anton van Balkom",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-borderline-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/10185630/files/metapsy-project%2Fdata-borderline-psyctr-23.0.1.zip/content"
+   },
+   {
+    "version": "23.0.0",
+    "title": "metapsy-project/data-borderline-psyctr: Version 23.0.0",
+    "released": "2023-11-22",
+    "lastSearch": "2023-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.10185552",
+    "authors": [
+     "Kim Setkowski",
+     "Christina Palantza",
+     "Wouter van Ballegooijen",
+     "Renske Gilissen",
+     "Matthijs Oud",
+     "Ioana Cristea",
+     "Hisashi Noma",
+     "Toshi Furukawa",
+     "Arnoud Arntz",
+     "Anton van Balkom",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-borderline-psyctr/tree/23.0.0",
+    "zip": "https://zenodo.org/api/records/10185552/files/metapsy-project%2Fdata-borderline-psyctr-23.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-anxiety-transdiagnostic",
+  "name": "Depression & Anxiety: Transdiagnostic Therapy",
+  "documentation": "https://docs.metapsy.org/databases/depression-anxiety-transdiagnostic/",
+  "doi": "10.5281/zenodo.7243836",
+  "versions": [
+   {
+    "version": "22.0.5",
+    "title": "metapsy-project/data-depression-anxiety-transdiagnostic: Version 22.0.5",
+    "released": "2022-10-24",
+    "lastSearch": "2022-01-01",
+    "studies": 45,
+    "doi": "10.5281/zenodo.7244589",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Mathias Harrer",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-anxiety-transdiagnostic/tree/22.0.5",
+    "zip": "https://zenodo.org/api/records/7244589/files/metapsy-project%2Fdata-depression-anxiety-transdiagnostic-22.0.5.zip/content"
+   },
+   {
+    "version": "22.0.4",
+    "title": "metapsy-project/data-depression-anxiety-transdiagnostic: Version 22.0.4",
+    "released": "2022-10-24",
+    "lastSearch": "2022-01-01",
+    "studies": 45,
+    "doi": "10.5281/zenodo.7244164",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Mathias Harrer",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-anxiety-transdiagnostic/tree/22.0.4",
+    "zip": "https://zenodo.org/api/records/7244164/files/metapsy-project%2Fdata-depression-anxiety-transdiagnostic-22.0.4.zip/content"
+   },
+   {
+    "version": "22.0.3",
+    "title": "metapsy-project/data-depression-anxiety-transdiagnostic: Version 22.0.3",
+    "released": "2022-10-24",
+    "lastSearch": "2022-01-01",
+    "studies": 45,
+    "doi": "10.5281/zenodo.7243926",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Mathias Harrer",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-anxiety-transdiagnostic/tree/22.0.3",
+    "zip": "https://zenodo.org/api/records/7243926/files/metapsy-project%2Fdata-depression-anxiety-transdiagnostic-22.0.3.zip/content"
+   },
+   {
+    "version": "22.0.2",
+    "title": "metapsy-project/data-depression-anxiety-transdiagnostic: Version 22.0.2",
+    "released": "2022-10-24",
+    "lastSearch": "2022-01-01",
+    "studies": 45,
+    "doi": "10.5281/zenodo.7243853",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Mathias Harrer",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-anxiety-transdiagnostic/tree/22.0.2",
+    "zip": "https://zenodo.org/api/records/7243853/files/metapsy-project%2Fdata-depression-anxiety-transdiagnostic-22.0.2.zip/content"
+   },
+   {
+    "version": "22.0.1",
+    "title": "metapsy-project/data-depression-anxiety-transdiagnostic: Version 22.0.1",
+    "released": "2022-10-24",
+    "lastSearch": "2022-01-01",
+    "studies": 45,
+    "doi": "10.5281/zenodo.7243837",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Mathias Harrer",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-anxiety-transdiagnostic/tree/22.0.1",
+    "zip": "https://zenodo.org/api/records/7243837/files/metapsy-project%2Fdata-depression-anxiety-transdiagnostic-22.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-childadol-psyctr",
+  "name": "Depression: Children & Adolescents",
+  "documentation": "https://docs.metapsy.org/databases/depression-childadol-psyctr/",
+  "doi": "10.5281/zenodo.8096828",
+  "versions": [
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-depression-ChildAdol-psyctr: Version 23.0.2",
+    "released": "2023-06-29",
+    "lastSearch": "2022-09-01",
+    "studies": 57,
+    "doi": "10.5281/zenodo.8097104",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-ChildAdol-psyctr/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/8097104/files/metapsy-project%2Fdata-depression-ChildAdol-psyctr-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-depression-ChildAdol-psyctr: Version 23.0.1",
+    "released": "2023-06-29",
+    "lastSearch": "2022-09-01",
+    "studies": 57,
+    "doi": "10.5281/zenodo.8096829",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-depression-ChildAdol-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/8096829/files/metapsy-project%2Fdata-depression-ChildAdol-psyctr-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-inpatients",
+  "name": "Depression: Inpatient Psychotherapy",
+  "documentation": "https://docs.metapsy.org/databases/depression-inpatients/",
+  "doi": "10.5281/zenodo.6881064",
+  "versions": [
+   {
+    "version": "22.2.1",
+    "title": "metapsy-project/data-depression-inpatients: Version 22.2.1",
+    "released": "2022-07-28",
+    "lastSearch": "2022-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.6926478",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-inpatients/tree/22.2.1",
+    "zip": "https://zenodo.org/api/records/6926478/files/metapsy-project%2Fdata-depression-inpatients-22.2.1.zip/content"
+   },
+   {
+    "version": "22.2.0",
+    "title": "metapsy-project/data-inpatients: Version 22.2.0",
+    "released": "2022-07-22",
+    "lastSearch": "2022-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.6884183",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-inpatients/tree/22.2.0",
+    "zip": "https://zenodo.org/api/records/6884183/files/metapsy-project%2Fdata-inpatients-22.2.0.zip/content"
+   },
+   {
+    "version": "22.1.0",
+    "title": "metapsy-project/data-inpatients: Version 22.1.0",
+    "released": "2022-07-22",
+    "lastSearch": "2022-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.6883932",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-inpatients/tree/22.1.0",
+    "zip": "https://zenodo.org/api/records/6883932/files/metapsy-project%2Fdata-inpatients-22.1.0.zip/content"
+   },
+   {
+    "version": "22.0.1",
+    "title": "metapsy-project/data-inpatients: Version 22.0.1",
+    "released": "2022-07-22",
+    "lastSearch": "2022-01-01",
+    "studies": 34,
+    "doi": "10.5281/zenodo.6881065",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-inpatients/tree/22.0.1",
+    "zip": "https://zenodo.org/api/records/6881065/files/metapsy-project%2Fdata-inpatients-22.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-perinatal-psyctr",
+  "name": "Depression: Perinatal Depression Prevention",
+  "documentation": "https://docs.metapsy.org/databases/depression-perinatal-psyctr/",
+  "doi": "10.5281/zenodo.18378280",
+  "versions": [
+   {
+    "version": "26.1.0",
+    "title": "metapsy-project/data-dep-perinatal-psyctr: Version 26.1.0",
+    "released": "2026-10-16",
+    "lastSearch": "2026-04-15",
+    "studies": 320,
+    "doi": "10.5281/zenodo.23413671",
+    "authors": [
+     "Emma Motrico",
+     "Irene Gómez-Gómez",
+     "Carlos Barquero-Jimenez",
+     "Alessia Caffieri",
+     "Paula de-Juan-Iglesias",
+     "Lennert Goossens",
+     "Isabel Caceres",
+     "Rosalba Company Córdoba",
+     "Pim Cuijpers",
+     "Mathias Harrer",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-dep-perinatal-psyctr/tree/26.1.0",
+    "zip": "https://zenodo.org/api/records/23413671/files/metapsy-project%2Fdata-dep-perinatal-psyctr-26.1.0.zip/content"
+   },
+   {
+    "version": "26.0.1",
+    "title": "metapsy-project/data-dep-perinatal-psyctr: Version 26.0.1",
+    "released": "2026-01-26",
+    "lastSearch": "2022-12-06",
+    "studies": 223,
+    "doi": "10.5281/zenodo.18378894",
+    "authors": [
+     "Emma Motrico",
+     "Irene Gómez-Gómez",
+     "Carlos Barquero-Jimenez",
+     "Alessia Caffieri",
+     "Paula de-Juan-Iglesias",
+     "Lennert Goossens",
+     "Isabel Caceres",
+     "Rosalba Company Córdoba",
+     "Pim Cuijpers",
+     "Mathias Harrer",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-dep-perinatal-psyctr/tree/26.0.1",
+    "zip": "https://zenodo.org/api/records/18378894/files/metapsy-project%2Fdata-dep-perinatal-psyctr-26.0.1.zip/content"
+   },
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-dep-perinatal-psyctr: Version 26.0.0",
+    "released": "2026-01-26",
+    "lastSearch": "2022-12-06",
+    "studies": 223,
+    "doi": "10.5281/zenodo.18378281",
+    "authors": [
+     "Emma Motrico",
+     "Irene Gómez-Gómez",
+     "Carlos Barquero-Jimenez",
+     "Alessia Caffieri",
+     "Paula de-Juan-Iglesias",
+     "Lennert Goossens",
+     "Isabel Caceres",
+     "Rosalba Company Córdoba",
+     "Pim Cuijpers",
+     "Mathias Harrer",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-dep-perinatal-psyctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/18378281/files/metapsy-project%2Fdata-dep-perinatal-psyctr-26.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-psiloctr",
+  "name": "Depression: Psilocybin-Assisted Interventions",
+  "documentation": "https://docs.metapsy.org/databases/depression-psiloctr/",
+  "doi": "10.5281/zenodo.15714852",
+  "versions": [
+   {
+    "version": "26.1.0",
+    "title": "metapsy-project/data-depression-psiloctr: Version 26.1.0",
+    "released": "2026-12-05",
+    "lastSearch": "2026-11-06",
+    "studies": 19,
+    "doi": "10.5281/zenodo.24867520",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep M. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/26.1.0",
+    "zip": "https://zenodo.org/api/records/24867520/files/metapsy-project%2Fdata-depression-psiloctr-26.1.0.zip/content"
+   },
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-depression-psiloctr: Version 26.0.0",
+    "released": "2026-07-07",
+    "lastSearch": "2025-10-31",
+    "studies": 15,
+    "doi": "10.5281/zenodo.21238231",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep M. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/21238231/files/metapsy-project%2Fdata-depression-psiloctr-26.0.0.zip/content"
+   },
+   {
+    "version": "25.1.2",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.1.2",
+    "released": "2025-11-20",
+    "lastSearch": "2025-10-31",
+    "studies": 15,
+    "doi": "10.5281/zenodo.17657950",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.1.2",
+    "zip": "https://zenodo.org/api/records/17657950/files/metapsy-project%2Fdata-depression-psiloctr-25.1.2.zip/content"
+   },
+   {
+    "version": "25.1.1",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.1.1",
+    "released": "2025-11-18",
+    "lastSearch": "2025-10-31",
+    "studies": 15,
+    "doi": "10.5281/zenodo.17643862",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.1.1",
+    "zip": "https://zenodo.org/api/records/17643862/files/metapsy-project%2Fdata-depression-psiloctr-25.1.1.zip/content"
+   },
+   {
+    "version": "25.1.0",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.1.0",
+    "released": "2025-11-16",
+    "lastSearch": "2025-10-31",
+    "studies": 15,
+    "doi": "10.5281/zenodo.17622101",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.1.0",
+    "zip": "https://zenodo.org/api/records/17622101/files/metapsy-project%2Fdata-depression-psiloctr-25.1.0.zip/content"
+   },
+   {
+    "version": "25.0.5",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.5",
+    "released": "2025-08-05",
+    "lastSearch": "2025-07-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.16742678",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.5",
+    "zip": "https://zenodo.org/api/records/16742678/files/metapsy-project%2Fdata-depression-psiloctr-25.0.5.zip/content"
+   },
+   {
+    "version": "25.0.4",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.4",
+    "released": "2025-07-04",
+    "lastSearch": "2025-01-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.15804874",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.4",
+    "zip": "https://zenodo.org/api/records/15804874/files/metapsy-project%2Fdata-depression-psiloctr-25.0.4.zip/content"
+   },
+   {
+    "version": "25.0.3",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.3",
+    "released": "2025-06-23",
+    "lastSearch": "2025-01-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.15724119",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.3",
+    "zip": "https://zenodo.org/api/records/15724119/files/metapsy-project%2Fdata-depression-psiloctr-25.0.3.zip/content"
+   },
+   {
+    "version": "25.0.2",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.2",
+    "released": "2025-06-22",
+    "lastSearch": "2025-01-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.15715529",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.2",
+    "zip": "https://zenodo.org/api/records/15715529/files/metapsy-project%2Fdata-depression-psiloctr-25.0.2.zip/content"
+   },
+   {
+    "version": "25.0.1",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.1",
+    "released": "2025-06-22",
+    "lastSearch": "2025-01-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.15714924",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.1",
+    "zip": "https://zenodo.org/api/records/15714924/files/metapsy-project%2Fdata-depression-psiloctr-25.0.1.zip/content"
+   },
+   {
+    "version": "25.0.0",
+    "title": "metapsy-project/data-depression-psiloctr: Version 25.0.0",
+    "released": "2025-06-22",
+    "lastSearch": "2025-01-01",
+    "studies": 12,
+    "doi": "10.5281/zenodo.15714853",
+    "authors": [
+     "S. Parker Singleton",
+     "Brooke L. Sevchik",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep N. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psiloctr/tree/25.0.0",
+    "zip": "https://zenodo.org/api/records/15714853/files/metapsy-project%2Fdata-depression-psiloctr-25.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-psyctr",
+  "name": "Depression: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/depression-psyctr/",
+  "doi": "10.5281/zenodo.7254845",
+  "versions": [
+   {
+    "version": "24.0.2",
+    "title": "metapsy-project/data-depression-psyctr: Version 24.0.2",
+    "released": "2025-08-29",
+    "lastSearch": "2024-01-01",
+    "studies": 480,
+    "doi": "10.5281/zenodo.16995904",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psyctr/tree/24.0.2",
+    "zip": "https://zenodo.org/api/records/16995904/files/metapsy-project%2Fdata-depression-psyctr-24.0.2.zip/content"
+   },
+   {
+    "version": "24.0.1",
+    "title": "metapsy-project/data-depression-psyctr: Version 24.0.1",
+    "released": "2025-08-29",
+    "lastSearch": "2024-01-01",
+    "studies": 480,
+    "doi": "10.5281/zenodo.16995663",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psyctr/tree/24.0.1",
+    "zip": "https://zenodo.org/api/records/16995663/files/metapsy-project%2Fdata-depression-psyctr-24.0.1.zip/content"
+   },
+   {
+    "version": "24.0.0",
+    "title": "metapsy-project/data-depression-psyctr: Version 24.0.0",
+    "released": "2025-08-29",
+    "lastSearch": "2024-01-01",
+    "studies": 480,
+    "doi": "10.5281/zenodo.16995629",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psyctr/tree/24.0.0",
+    "zip": "https://zenodo.org/api/records/16995629/files/metapsy-project%2Fdata-depression-psyctr-24.0.0.zip/content"
+   },
+   {
+    "version": "22.0.2",
+    "title": "metapsy-project/data-depression-psyctr: Version 22.0.2",
+    "released": "2022-10-26",
+    "lastSearch": "2022-01-01",
+    "studies": 415,
+    "doi": "10.5281/zenodo.7255037",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psyctr/tree/22.0.2",
+    "zip": "https://zenodo.org/api/records/7255037/files/metapsy-project%2Fdata-depression-psyctr-22.0.2.zip/content"
+   },
+   {
+    "version": "20.0.1",
+    "title": "metapsy-project/data-depression-psyctr: Version 20.0.1",
+    "released": "2022-10-26",
+    "lastSearch": "2022-01-01",
+    "studies": null,
+    "doi": "10.5281/zenodo.7254846",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Constantin Yves Plessen",
+     "Marketa Ciharova",
+     "David Ebert",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-psyctr/tree/20.0.1",
+    "zip": "https://zenodo.org/api/records/7254846/files/metapsy-project%2Fdata-depression-psyctr-20.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "depression-selfguided-psyctr",
+  "name": "Depression: Self-Guided Interventions",
+  "documentation": "https://docs.metapsy.org/databases/depression-selfguided-psyctr/",
+  "doi": "10.5281/zenodo.12705748",
+  "versions": [
+   {
+    "version": "24.0.3",
+    "title": "metapsy-project/data-depression-selfguided-psyctr: Version 24.0.3",
+    "released": "2024-07-11",
+    "lastSearch": "2024-01-01",
+    "studies": 92,
+    "doi": "10.5281/zenodo.12721446",
+    "authors": [
+     "Lingyao Tong",
+     "Olga-Maria Panagiotopoulou",
+     "Clara Miguel",
+     "Pim Cuijpers",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-selfguided-psyctr/tree/24.0.3",
+    "zip": "https://zenodo.org/api/records/12721446/files/metapsy-project%2Fdata-depression-selfguided-psyctr-24.0.3.zip/content"
+   },
+   {
+    "version": "24.0.2",
+    "title": "metapsy-project/data-depression-selfguided-psyctr: Version 24.0.2",
+    "released": "2024-07-10",
+    "lastSearch": "2024-01-01",
+    "studies": 92,
+    "doi": "10.5281/zenodo.12705749",
+    "authors": [
+     "Lingyao Tong",
+     "Olga-Maria Panagiotopoulou",
+     "Clara Miguel",
+     "Pim Cuijpers",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-depression-selfguided-psyctr/tree/24.0.2",
+    "zip": "https://zenodo.org/api/records/12705749/files/metapsy-project%2Fdata-depression-selfguided-psyctr-24.0.2.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "ed-digital-psyctr",
+  "name": "Eating Disorders: Digital Interventions",
+  "documentation": "https://docs.metapsy.org/databases/ed-digital-psyctr/",
+  "doi": "10.5281/zenodo.21996490",
+  "versions": [
+   {
+    "version": "26.0.2",
+    "title": "metapsy-project/data-ed-digital-psyctr: Version 26.0.2",
+    "released": "2026-08-19",
+    "lastSearch": "2025-10-01",
+    "studies": 36,
+    "doi": "10.5281/zenodo.22018260",
+    "authors": [
+     "Jake Linardon"
+    ],
+    "github": "https://github.com/metapsy-project/data-ed-digital-psyctr/tree/26.0.2",
+    "zip": "https://zenodo.org/api/records/22018260/files/metapsy-project%2Fdata-ed-digital-psyctr-26.0.2.zip/content"
+   },
+   {
+    "version": "26.0.1",
+    "title": "metapsy-project/data-ed-digital-psyctr: 26.0.1",
+    "released": "2026-08-18",
+    "lastSearch": "2025-10-01",
+    "studies": 36,
+    "doi": "10.5281/zenodo.21996491",
+    "authors": [
+     "Jake Linardon"
+    ],
+    "github": "https://github.com/metapsy-project/data-ed-digital-psyctr/tree/26.0.1",
+    "zip": "https://zenodo.org/api/records/21996491/files/metapsy-project%2Fdata-ed-digital-psyctr-26.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "ed-psyctr",
+  "name": "Eating Disorders: Cognitive Behavioral Treatments",
+  "documentation": "https://docs.metapsy.org/databases/ed-psyctr/",
+  "doi": "10.5281/zenodo.15663216",
+  "versions": [
+   {
+    "version": "25.0.0",
+    "title": "metapsy-project/data-ed-psyctr: Version 25.0.0",
+    "released": "2025-06-14",
+    "lastSearch": "2024-01-01",
+    "studies": 36,
+    "doi": "10.5281/zenodo.15663217",
+    "authors": [
+     "Jake Linardon",
+     "Aaron Keshen",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Tara Donker",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-ed-psyctr/tree/25.0.0",
+    "zip": "https://zenodo.org/api/records/15663217/files/metapsy-project%2Fdata-ed-psyctr-25.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "gad-psyctr",
+  "name": "Generalized Anxiety Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/gad-psyctr/",
+  "doi": "10.5281/zenodo.10185216",
+  "versions": [
+   {
+    "version": "23.0.4",
+    "title": "metapsy-project/data-gad-psyctr: Version 23.0.4",
+    "released": "2024-04-17",
+    "lastSearch": "2023-01-01",
+    "studies": 50,
+    "doi": "10.5281/zenodo.10984340",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-gad-psyctr/tree/23.0.4",
+    "zip": "https://zenodo.org/api/records/10984340/files/metapsy-project%2Fdata-gad-psyctr-23.0.4.zip/content"
+   },
+   {
+    "version": "23.0.3",
+    "title": "metapsy-project/data-gad-psyctr: Version 23.0.3",
+    "released": "2024-04-13",
+    "lastSearch": "2023-01-01",
+    "studies": 50,
+    "doi": "10.5281/zenodo.10968425",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-gad-psyctr/tree/23.0.3",
+    "zip": "https://zenodo.org/api/records/10968425/files/metapsy-project%2Fdata-gad-psyctr-23.0.3.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-gad-psyctr: Version 23.0.2",
+    "released": "2023-11-22",
+    "lastSearch": "2023-01-01",
+    "studies": 50,
+    "doi": "10.5281/zenodo.10185418",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-gad-psyctr/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/10185418/files/metapsy-project%2Fdata-gad-psyctr-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-gad-psyctr: Version 23.0.1",
+    "released": "2023-11-22",
+    "lastSearch": "2023-01-01",
+    "studies": 50,
+    "doi": "10.5281/zenodo.10185339",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-gad-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/10185339/files/metapsy-project%2Fdata-gad-psyctr-23.0.1.zip/content"
+   },
+   {
+    "version": "23.0.0",
+    "title": "metapsy-project/data-gad-psyctr: Version 23.0.0",
+    "released": "2023-11-22",
+    "lastSearch": "2023-01-01",
+    "studies": 50,
+    "doi": "10.5281/zenodo.10185217",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-gad-psyctr/tree/23.0.0",
+    "zip": "https://zenodo.org/api/records/10185217/files/metapsy-project%2Fdata-gad-psyctr-23.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "gambling-psyctr",
+  "name": "Problem Gambling: Psychological Treatments",
+  "documentation": "https://docs.metapsy.org/databases/gambling-psyctr/",
+  "doi": "10.5281/zenodo.8115993",
+  "versions": [
+   {
+    "version": "26.0.1",
+    "title": "metapsy-project/data-gambling-psyctr: Version 26.0.1",
+    "released": "2026-04-27",
+    "lastSearch": "2026-01-01",
+    "studies": 43,
+    "doi": "10.5281/zenodo.19822485",
+    "authors": [
+     "Rory A. Pfund"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/26.0.1",
+    "zip": "https://zenodo.org/api/records/19822485/files/metapsy-project%2Fdata-gambling-psyctr-26.0.1.zip/content"
+   },
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-gambling-psyctr: Version 26.0.0",
+    "released": "2026-04-27",
+    "lastSearch": "2026-01-01",
+    "studies": 43,
+    "doi": "10.5281/zenodo.19821819",
+    "authors": [
+     "Rory A. Pfund"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/19821819/files/metapsy-project%2Fdata-gambling-psyctr-26.0.0.zip/content"
+   },
+   {
+    "version": "25.0.0",
+    "title": "metapsy-project/data-gambling-psyctr: Version 25.0.0",
+    "released": "2025-08-26",
+    "lastSearch": "2025-01-01",
+    "studies": 42,
+    "doi": "10.5281/zenodo.16950999",
+    "authors": [
+     "Rory A. Pfund"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/25.0.0",
+    "zip": "https://zenodo.org/api/records/16950999/files/metapsy-project%2Fdata-gambling-psyctr-25.0.0.zip/content"
+   },
+   {
+    "version": "24.0.2",
+    "title": "metapsy-project/data-gambling-psyctr: Version 24.0.2",
+    "released": "2024-08-15",
+    "lastSearch": "2024-01-01",
+    "studies": 39,
+    "doi": "10.5281/zenodo.13327284",
+    "authors": [
+     "Rory A. Pfund"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/24.0.2",
+    "zip": "https://zenodo.org/api/records/13327284/files/metapsy-project%2Fdata-gambling-psyctr-24.0.2.zip/content"
+   },
+   {
+    "version": "24.0.1",
+    "title": "metapsy-project/data-gambling-psyctr: Version 24.0.1",
+    "released": "2024-07-24",
+    "lastSearch": "2024-01-01",
+    "studies": 38,
+    "doi": "10.5281/zenodo.12805701",
+    "authors": [
+     "Rory A. Pfund"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/24.0.1",
+    "zip": "https://zenodo.org/api/records/12805701/files/metapsy-project%2Fdata-gambling-psyctr-24.0.1.zip/content"
+   },
+   {
+    "version": "24.0.0",
+    "title": "metapsy-project/data-gambling-psyctr: Version 24.0.0",
+    "released": "2024-07-21",
+    "lastSearch": "2024-01-01",
+    "studies": 38,
+    "doi": "10.5281/zenodo.12790090",
+    "authors": [
+     "Rory A. Pfund",
+     "David P. Forman",
+     "Shelby K. Whalen",
+     "James M. Zech",
+     "Meredith K. Ginley",
+     "Samuel C. Peter",
+     "Nicholas W. McAfee",
+     "James P. Whelan"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-psyctr/tree/24.0.0",
+    "zip": "https://zenodo.org/api/records/12790090/files/metapsy-project%2Fdata-gambling-psyctr-24.0.0.zip/content"
+   },
+   {
+    "version": "23.0.5",
+    "title": "metapsy-project/data-gambling-cbt: Version 23.0.5",
+    "released": "2023-09-19",
+    "lastSearch": "2022-07-01",
+    "studies": 27,
+    "doi": "10.5281/zenodo.8361399",
+    "authors": [
+     "Rory A. Pfund",
+     "David P. Forman",
+     "Shelby K. Whalen",
+     "James M. Zech",
+     "Meredith K. Ginley",
+     "Samuel C. Peter",
+     "Nicholas W. McAfee",
+     "James P. Whelan"
+    ],
+    "github": "https://github.com/metapsy-project/data-gambling-cbt/tree/23.0.5",
+    "zip": "https://zenodo.org/api/records/8361399/files/metapsy-project%2Fdata-gambling-cbt-23.0.5.zip/content"
+   },
+   {
+    "version": "23.0.3",
+    "title": "metapsy-project/data-gambling-cbt: Version 23.0.3",
+    "released": "2023-07-05",
+    "lastSearch": "2022-07-01",
+    "studies": 27,
+    "doi": "10.5281/zenodo.8116529",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-gambling-cbt/tree/23.0.3",
+    "zip": "https://zenodo.org/api/records/8116529/files/metapsy-project%2Fdata-gambling-cbt-23.0.3.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-gambling-cbt: Version 23.0.2",
+    "released": "2023-07-05",
+    "lastSearch": "2022-07-01",
+    "studies": 27,
+    "doi": "10.5281/zenodo.8116523",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-gambling-cbt/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/8116523/files/metapsy-project%2Fdata-gambling-cbt-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-gambling-cbt: Version 23.0.1",
+    "released": "2023-07-05",
+    "lastSearch": "2022-07-01",
+    "studies": 27,
+    "doi": "10.5281/zenodo.8115994",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-gambling-cbt/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/8115994/files/metapsy-project%2Fdata-gambling-cbt-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "grief-psyctr",
+  "name": "Prolonged Grief: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/grief-psyctr/",
+  "doi": "10.5281/zenodo.15538811",
+  "versions": [
+   {
+    "version": "25.0.4",
+    "title": "metapsy-project/data-grief-psyctr: Version 25.0.4",
+    "released": "2025-05-28",
+    "lastSearch": "2023-09-01",
+    "studies": 35,
+    "doi": "10.5281/zenodo.15540110",
+    "authors": [
+     "Soledad Quero",
+     "Sara Fernández-Buendia",
+     "Jorge Grimaldos",
+     "Laura de la Coba-Cañizares",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-grief-psyctr/tree/25.0.4",
+    "zip": "https://zenodo.org/api/records/15540110/files/metapsy-project%2Fdata-grief-psyctr-25.0.4.zip/content"
+   },
+   {
+    "version": "25.0.3",
+    "title": "metapsy-project/data-grief-psyctr: Version 25.0.3",
+    "released": "2025-05-28",
+    "lastSearch": "2023-09-01",
+    "studies": 35,
+    "doi": "10.5281/zenodo.15539895",
+    "authors": [
+     "Soledad Quero",
+     "Jorge Grimaldos",
+     "Sara Fernández-Buendia",
+     "Laura de la Coba-Cañizares",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-grief-psyctr/tree/25.0.3",
+    "zip": "https://zenodo.org/api/records/15539895/files/metapsy-project%2Fdata-grief-psyctr-25.0.3.zip/content"
+   },
+   {
+    "version": "25.0.2",
+    "title": "metapsy-project/data-grief-psyctr: Version 25.0.2",
+    "released": "2025-05-28",
+    "lastSearch": "2023-09-01",
+    "studies": 35,
+    "doi": "10.5281/zenodo.15539886",
+    "authors": [
+     "Soledad Quero",
+     "Jorge Grimaldos",
+     "Sara Fernández-Buendia",
+     "Laura de la Coba-Cañizares",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-grief-psyctr/tree/25.0.2",
+    "zip": "https://zenodo.org/api/records/15539886/files/metapsy-project%2Fdata-grief-psyctr-25.0.2.zip/content"
+   },
+   {
+    "version": "25.0.1",
+    "title": "metapsy-project/data-grief-psyctr: Version 25.0.1",
+    "released": "2025-05-28",
+    "lastSearch": "2023-09-01",
+    "studies": 35,
+    "doi": "10.5281/zenodo.15538812",
+    "authors": [
+     "Soledad Quero",
+     "Jorge Grimaldos",
+     "Sara Fernández-Buendia",
+     "Laura de la Coba-Cañizares",
+     "Clara Miguel"
+    ],
+    "github": "https://github.com/metapsy-project/data-grief-psyctr/tree/25.0.1",
+    "zip": "https://zenodo.org/api/records/15538812/files/metapsy-project%2Fdata-grief-psyctr-25.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "insomnia-psyctr",
+  "name": "Insomnia: Psychological Treatments",
+  "documentation": "https://docs.metapsy.org/databases/insomnia-psyctr/",
+  "doi": "10.5281/zenodo.23977511",
+  "versions": [
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/insomnia-psyctr: Version 26.0.0",
+    "released": "2026-11-05",
+    "lastSearch": "2025-03-12",
+    "studies": 249,
+    "doi": "10.5281/zenodo.23977512",
+    "authors": [
+     "Yuki Furukawa",
+     "Masatsugu Sakata",
+     "Annemieke van Straten",
+     "Fee Benz",
+     "Satoshi Funada",
+     "Toshi A Furukawa",
+     "Shintaro Hara",
+     "Elisabeth Hertenstein",
+     "Kota Imai",
+     "Mari Inoue",
+     "Azusa Ishii",
+     "Masami Ito",
+     "Keita Kawai",
+     "Shino Kikuchi",
+     "Daiki Nagaoka",
+     "Shun Nakajima",
+     "Michael Perlis",
+     "Simen Berg Saksvik",
+     "Shunichi Sato",
+     "Seina Shinno",
+     "Yusuke Takahashi",
+     "Hikari Nishimura Takashina",
+     "Rie Toyomoto",
+     "Cagdas Türkmen",
+     "Daniel Vethe",
+     "Ryuichiro Yamamoto"
+    ],
+    "github": "https://github.com/metapsy-project/insomnia-psyctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/23977512/files/metapsy-project%2Finsomnia-psyctr-26.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "ocd-psyctr",
+  "name": "Obsessive-Compulsive Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/ocd-psyctr/",
+  "doi": "10.5281/zenodo.10471942",
+  "versions": [
+   {
+    "version": "24.0.1",
+    "title": "metapsy-project/data-ocd-psyctr: Version 24.0.1",
+    "released": "2024-01-08",
+    "lastSearch": "2023-01-01",
+    "studies": 47,
+    "doi": "10.5281/zenodo.10472011",
+    "authors": [
+     "Yingying Wang",
+     "Clara Miguel",
+     "Marketa Ciharova",
+     "Arpana Amarnath",
+     "Jingyuan Lin",
+     "Ruiying Zhao",
+     "Marieke B.J. Toffolo",
+     "Sascha Y. Struijs",
+     "Leonore M. de Wit ",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-ocd-psyctr/tree/24.0.1",
+    "zip": "https://zenodo.org/api/records/10472011/files/metapsy-project%2Fdata-ocd-psyctr-24.0.1.zip/content"
+   },
+   {
+    "version": "24.0.0",
+    "title": "metapsy-project/data-ocd-psyctr: Version 24.0.0",
+    "released": "2024-01-08",
+    "lastSearch": "2023-01-01",
+    "studies": 47,
+    "doi": "10.5281/zenodo.10471943",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-ocd-psyctr/tree/24.0.0",
+    "zip": "https://zenodo.org/api/records/10471943/files/metapsy-project%2Fdata-ocd-psyctr-24.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "panic-psyctr",
+  "name": "Panic Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/panic-psyctr/",
+  "doi": "10.5281/zenodo.7863722",
+  "versions": [
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-panic-psyctr: Version 23.0.1",
+    "released": "2023-04-25",
+    "lastSearch": "2021-01-01",
+    "studies": 71,
+    "doi": "10.5281/zenodo.7863723",
+    "authors": [
+     "Davide Papola"
+    ],
+    "github": "https://github.com/metapsy-project/data-panic-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/7863723/files/metapsy-project%2Fdata-panic-psyctr-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "peer-support",
+  "name": "Mental Health: Peer Support Interventions",
+  "documentation": "https://docs.metapsy.org/databases/peer-support/",
+  "doi": "10.5281/zenodo.7687898",
+  "versions": [
+   {
+    "version": "23.0.3",
+    "title": "metapsy-project/data-peer-support-interventions: Version 23.0.3",
+    "released": "2023-03-01",
+    "lastSearch": "2020-12-18",
+    "studies": 28,
+    "doi": "10.5281/zenodo.7688050",
+    "authors": [
+     "Dorien Smit",
+     "Clara Miguel",
+     "Janna Vrijsen",
+     "Bart Groeneweg",
+     "Jan Spijker",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-peer-support-interventions/tree/23.0.3",
+    "zip": "https://zenodo.org/api/records/7688050/files/metapsy-project%2Fdata-peer-support-interventions-23.0.3.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-peer-support-interventions: Version 23.0.2",
+    "released": "2023-03-01",
+    "lastSearch": "2020-12-18",
+    "studies": 28,
+    "doi": "10.5281/zenodo.7687922",
+    "authors": [
+     "Dorien Smit",
+     "Clara Miguel",
+     "Janna Vrijsen",
+     "Bart Groeneweg",
+     "Jan Spijker",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-peer-support-interventions/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/7687922/files/metapsy-project%2Fdata-peer-support-interventions-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-peer-support-interventions: Version 23.0.1",
+    "released": "2023-03-01",
+    "lastSearch": "2020-12-18",
+    "studies": 28,
+    "doi": "10.5281/zenodo.7687899",
+    "authors": [
+     "Dorien Smit",
+     "Clara Miguel",
+     "Janna Vrijsen",
+     "Bart Groeneweg",
+     "Jan Spijker",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-peer-support-interventions/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/7687899/files/metapsy-project%2Fdata-peer-support-interventions-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "psychosis-psyctr",
+  "name": "Psychosis: Psychological Treatments",
+  "documentation": "https://docs.metapsy.org/databases/psychosis-psyctr/",
+  "doi": "10.5281/zenodo.7782324",
+  "versions": [
+   {
+    "version": "26.0.3",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 26.0.3",
+    "released": "2026-11-17",
+    "lastSearch": "2024-05-01",
+    "studies": 163,
+    "doi": "10.5281/zenodo.24302403",
+    "authors": [
+     "Djordje Basic",
+     "Clara Miguel",
+     "Antonia Leousi",
+     "Arzu Salmanova",
+     "Lorien Wever",
+     "Gustavo Marquez-Flores",
+     "Alexandru-Constantin Hanches",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/26.0.3",
+    "zip": "https://zenodo.org/api/records/24302403/files/metapsy-project%2Fdata-psychosis-psyctr-26.0.3.zip/content"
+   },
+   {
+    "version": "26.0.2",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 26.0.2",
+    "released": "2026-08-21",
+    "lastSearch": "2024-05-01",
+    "studies": 163,
+    "doi": "10.5281/zenodo.22044340",
+    "authors": [
+     "Djordje Basic",
+     "Clara Miguel",
+     "Antonia Leousi",
+     "Arzu Salmanova",
+     "Lorien Wever",
+     "Gustavo Marquez-Flores",
+     "Alexandru-Constantin Hanches",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/26.0.2",
+    "zip": "https://zenodo.org/api/records/22044340/files/metapsy-project%2Fdata-psychosis-psyctr-26.0.2.zip/content"
+   },
+   {
+    "version": "26.0.1",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 26.0.1",
+    "released": "2026-08-20",
+    "lastSearch": "2024-05-01",
+    "studies": 165,
+    "doi": "10.5281/zenodo.22032004",
+    "authors": [
+     "Djordje Basic",
+     "Clara Miguel",
+     "Antonia Leousi",
+     "Arzu Salmanova",
+     "Lorien Wever",
+     "Gustavo Marquez-Flores",
+     "Alexandru-Constantin Hanches",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/26.0.1",
+    "zip": "https://zenodo.org/api/records/22032004/files/metapsy-project%2Fdata-psychosis-psyctr-26.0.1.zip/content"
+   },
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 26.0.0",
+    "released": "2026-08-20",
+    "lastSearch": "2024-05-01",
+    "studies": 165,
+    "doi": "10.5281/zenodo.22031732",
+    "authors": [
+     "Djordje Basic",
+     "Clara Miguel",
+     "Antonia Leousi",
+     "Arzu Salmanova",
+     "Lorien Wever",
+     "Gustavo Marquez-Flores",
+     "Alexandru-Constantin Hanches",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/22031732/files/metapsy-project%2Fdata-psychosis-psyctr-26.0.0.zip/content"
+   },
+   {
+    "version": "23.1.4",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.1.4",
+    "released": "2023-03-31",
+    "lastSearch": "2017-01-01",
+    "studies": 80,
+    "doi": "10.5281/zenodo.7788019",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.1.4",
+    "zip": "https://zenodo.org/api/records/7788019/files/metapsy-project%2Fdata-psychosis-psyctr-23.1.4.zip/content"
+   },
+   {
+    "version": "23.1.3",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.1.3",
+    "released": "2023-03-31",
+    "lastSearch": "2017-01-01",
+    "studies": 80,
+    "doi": "10.5281/zenodo.7788004",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.1.3",
+    "zip": "https://zenodo.org/api/records/7788004/files/metapsy-project%2Fdata-psychosis-psyctr-23.1.3.zip/content"
+   },
+   {
+    "version": "23.1.2",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.1.2",
+    "released": "2023-03-31",
+    "lastSearch": "2017-01-01",
+    "studies": 80,
+    "doi": "10.5281/zenodo.7787971",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.1.2",
+    "zip": "https://zenodo.org/api/records/7787971/files/metapsy-project%2Fdata-psychosis-psyctr-23.1.2.zip/content"
+   },
+   {
+    "version": "23.1.1",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.1.1",
+    "released": "2023-03-31",
+    "lastSearch": "2017-01-01",
+    "studies": 80,
+    "doi": "10.5281/zenodo.7787890",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.1.1",
+    "zip": "https://zenodo.org/api/records/7787890/files/metapsy-project%2Fdata-psychosis-psyctr-23.1.1.zip/content"
+   },
+   {
+    "version": "23.1.0",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.1.0",
+    "released": "2023-03-30",
+    "lastSearch": "2017-01-01",
+    "studies": 81,
+    "doi": "10.5281/zenodo.7785841",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.1.0",
+    "zip": "https://zenodo.org/api/records/7785841/files/metapsy-project%2Fdata-psychosis-psyctr-23.1.0.zip/content"
+   },
+   {
+    "version": "23.0.4",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.0.4",
+    "released": "2023-03-29",
+    "lastSearch": "2017-01-01",
+    "studies": 81,
+    "doi": "10.5281/zenodo.7782698",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.0.4",
+    "zip": "https://zenodo.org/api/records/7782698/files/metapsy-project%2Fdata-psychosis-psyctr-23.0.4.zip/content"
+   },
+   {
+    "version": "23.0.3",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.0.3",
+    "released": "2023-03-29",
+    "lastSearch": "2017-01-01",
+    "studies": 81,
+    "doi": "10.5281/zenodo.7782695",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.0.3",
+    "zip": "https://zenodo.org/api/records/7782695/files/metapsy-project%2Fdata-psychosis-psyctr-23.0.3.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.0.2",
+    "released": "2023-03-29",
+    "lastSearch": "2017-01-01",
+    "studies": 81,
+    "doi": "10.5281/zenodo.7782652",
+    "authors": [
+     "Edel Mc Glanaghy",
+     "David Turner",
+     "Georgina A. Davis",
+     "Helen Sharpe",
+     "Nadine Dougall",
+     "Paul Morris",
+     "Wendy Prentice",
+     "Paul Hutton"
+    ],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/7782652/files/metapsy-project%2Fdata-psychosis-psyctr-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-psychosis-psyctr: Version 23.0.1",
+    "released": "2023-03-29",
+    "lastSearch": "2017-01-01",
+    "studies": 81,
+    "doi": "10.5281/zenodo.7782325",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-psychosis-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/7782325/files/metapsy-project%2Fdata-psychosis-psyctr-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "ptsd-mdmactr",
+  "name": "Post-Traumatic Stress Disorder: MDMA-Assisted Interventions",
+  "documentation": "https://docs.metapsy.org/databases/ptsd-mdmactr/",
+  "doi": "10.5281/zenodo.18740439",
+  "versions": [
+   {
+    "version": "26.0.1",
+    "title": "metapsy-project/data-ptsd-mdmactr: Version 26.0.1",
+    "released": "2026-03-26",
+    "lastSearch": "2025-11-25",
+    "studies": 6,
+    "doi": "10.5281/zenodo.19233985",
+    "authors": [
+     "Brooke L. Sevchik",
+     "S. Parker Singleton",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep M. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "David B. Yaden",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-mdmactr/tree/26.0.1",
+    "zip": "https://zenodo.org/api/records/19233985/files/metapsy-project%2Fdata-ptsd-mdmactr-26.0.1.zip/content"
+   },
+   {
+    "version": "26.0.0",
+    "title": "metapsy-project/data-ptsd-mdmactr: Version 26.0.0",
+    "released": "2026-02-23",
+    "lastSearch": "2025-11-25",
+    "studies": 6,
+    "doi": "10.5281/zenodo.18740440",
+    "authors": [
+     "Brooke L. Sevchik",
+     "S. Parker Singleton",
+     "Analiese Lahey",
+     "Megan Jones",
+     "Sandeep M. Nayak",
+     "Eric C. Strain",
+     "Simon N. Vandekar",
+     "Robert H. Dworkin",
+     "J. Cobb Scott",
+     "Theodore D. Satterthwaite"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-mdmactr/tree/26.0.0",
+    "zip": "https://zenodo.org/api/records/18740440/files/metapsy-project%2Fdata-ptsd-mdmactr-26.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "ptsd-psyctr",
+  "name": "Post-Traumatic Stress Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/ptsd-psyctr/",
+  "doi": "10.5281/zenodo.10027042",
+  "versions": [
+   {
+    "version": "23.0.3",
+    "title": "metapsy-project/data-ptsd-psyctr: Version 23.0.3",
+    "released": "2023-10-26",
+    "lastSearch": "2023-03-03",
+    "studies": 102,
+    "doi": "10.5281/zenodo.10044735",
+    "authors": [
+     "National Center for PTSD, US Department of Veterans Affairs"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-psyctr/tree/23.0.3",
+    "zip": "https://zenodo.org/api/records/10044735/files/metapsy-project%2Fdata-ptsd-psyctr-23.0.3.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-ptsd-psyctr: Version 23.0.2",
+    "released": "2023-10-26",
+    "lastSearch": "2023-03-03",
+    "studies": 102,
+    "doi": "10.5281/zenodo.10044642",
+    "authors": [
+     "National Center for PTSD, US Department of Veterans Affairs"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-psyctr/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/10044642/files/metapsy-project%2Fdata-ptsd-psyctr-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-ptsd-psyctr: Version 23.0.1",
+    "released": "2023-10-20",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.10027664",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/10027664/files/metapsy-project%2Fdata-ptsd-psyctr-23.0.1.zip/content"
+   },
+   {
+    "version": "23.0.0",
+    "title": "metapsy-project/data-ptsd-psyctr: Version 23.0.0",
+    "released": "2023-10-20",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.10027043",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-ptsd-psyctr/tree/23.0.0",
+    "zip": "https://zenodo.org/api/records/10027043/files/metapsy-project%2Fdata-ptsd-psyctr-23.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "sad-psyctr",
+  "name": "Social Anxiety Disorder: Psychotherapy versus Control Groups",
+  "documentation": "https://docs.metapsy.org/databases/sad-psyctr/",
+  "doi": "10.5281/zenodo.12726122",
+  "versions": [
+   {
+    "version": "24.0.1",
+    "title": "metapsy-project/data-sad-psyctr: Version 24.0.1",
+    "released": "2024-07-12",
+    "lastSearch": "2024-01-01",
+    "studies": 66,
+    "doi": "10.5281/zenodo.12735373",
+    "authors": [
+     "Nino de Ponti",
+     "Minoo Matbouriahi",
+     "Pamela Franco",
+     "Mathias Harrer",
+     "Clara Miguel",
+     "Davide Papola",
+     " Ayşesu Sicimoğlu",
+     "Pim Cuijpers",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-sad-psyctr/tree/24.0.1",
+    "zip": "https://zenodo.org/api/records/12735373/files/metapsy-project%2Fdata-sad-psyctr-24.0.1.zip/content"
+   },
+   {
+    "version": "24.0.0",
+    "title": "metapsy-project/data-sad-psyctr: Version 24.0.0",
+    "released": "2024-07-11",
+    "lastSearch": "2024-01-01",
+    "studies": 66,
+    "doi": "10.5281/zenodo.12726123",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-sad-psyctr/tree/24.0.0",
+    "zip": "https://zenodo.org/api/records/12726123/files/metapsy-project%2Fdata-sad-psyctr-24.0.0.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "suicide-psyctr",
+  "name": "Suicide: Preventive Interventions",
+  "documentation": "https://docs.metapsy.org/databases/suicide-psyctr/",
+  "doi": "10.5281/zenodo.8364508",
+  "versions": [
+   {
+    "version": "24.0.1",
+    "title": "metapsy-project/data-suicide-psyctr: Version 24.0.1",
+    "released": "2025-05-14",
+    "lastSearch": "2023-04-01",
+    "studies": 149,
+    "doi": "10.5281/zenodo.15402559",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/24.0.1",
+    "zip": "https://zenodo.org/api/records/15402559/files/metapsy-project%2Fdata-suicide-psyctr-24.0.1.zip/content"
+   },
+   {
+    "version": "24.0.0",
+    "title": "metapsy-project/data-suicide-psyctr: Release 2024-10-15",
+    "released": "2024-10-15",
+    "lastSearch": "2023-04-01",
+    "studies": 149,
+    "doi": "10.5281/zenodo.13933379",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/24.0.0",
+    "zip": "https://zenodo.org/api/records/13933379/files/metapsy-project%2Fdata-suicide-psyctr-24.0.0.zip/content"
+   },
+   {
+    "version": "23.1.1",
+    "title": "metapsy-project/data-suicide-psyctr: Version 23.1.1",
+    "released": "2023-10-02",
+    "lastSearch": "2022-01-01",
+    "studies": 145,
+    "doi": "10.5281/zenodo.8398583",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/23.1.1",
+    "zip": "https://zenodo.org/api/records/8398583/files/metapsy-project%2Fdata-suicide-psyctr-23.1.1.zip/content"
+   },
+   {
+    "version": "23.1.0",
+    "title": "metapsy-project/data-suicide-psyctr: Version 23.1.0",
+    "released": "2023-09-21",
+    "lastSearch": "2022-01-01",
+    "studies": 145,
+    "doi": "10.5281/zenodo.8366804",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/23.1.0",
+    "zip": "https://zenodo.org/api/records/8366804/files/metapsy-project%2Fdata-suicide-psyctr-23.1.0.zip/content"
+   },
+   {
+    "version": "23.0.2",
+    "title": "metapsy-project/data-suicide-psyctr: Version 23.0.2",
+    "released": "2023-09-20",
+    "lastSearch": "2022-01-01",
+    "studies": 145,
+    "doi": "10.5281/zenodo.8364709",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/23.0.2",
+    "zip": "https://zenodo.org/api/records/8364709/files/metapsy-project%2Fdata-suicide-psyctr-23.0.2.zip/content"
+   },
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-suicide-psyctr: Version 23.0.1",
+    "released": "2023-09-20",
+    "lastSearch": "2022-01-01",
+    "studies": 145,
+    "doi": "10.5281/zenodo.8364509",
+    "authors": [
+     "Wouter van Ballegooijen",
+     "Josine Rawee",
+     "Christina Palantza",
+     "Clara Miguel",
+     "Mathias Harrer",
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-suicide-psyctr/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/8364509/files/metapsy-project%2Fdata-suicide-psyctr-23.0.1.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "template",
+  "name": "template",
+  "documentation": "https://docs.metapsy.org/databases/depression-inpatients/",
+  "doi": "10.5281/zenodo.6617815",
+  "versions": [
+   {
+    "version": "22.8.6",
+    "title": "metapsy-project/data-template: Version 22.8.6",
+    "released": "2022-07-14",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6835273",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.6",
+    "zip": "https://zenodo.org/api/records/6835273/files/metapsy-project%2Fdata-template-22.8.6.zip/content"
+   },
+   {
+    "version": "22.8.5",
+    "title": "metapsy-project/data-template: Version 22.8.5",
+    "released": "2022-07-04",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6793538",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.5",
+    "zip": "https://zenodo.org/api/records/6793538/files/metapsy-project%2Fdata-template-22.8.5.zip/content"
+   },
+   {
+    "version": "22.8.4",
+    "title": "metapsy-project/data-template: Version 22.8.4",
+    "released": "2022-07-02",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6791001",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.4",
+    "zip": "https://zenodo.org/api/records/6791001/files/metapsy-project%2Fdata-template-22.8.4.zip/content"
+   },
+   {
+    "version": "22.8.3",
+    "title": "metapsy-project/data-template: Version 22.8.3",
+    "released": "2022-07-02",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6790402",
+    "authors": [
+     "Pim Cuijpers",
+     "Clara Miguel",
+     "Eirini Karyotaki"
+    ],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.3",
+    "zip": "https://zenodo.org/api/records/6790402/files/metapsy-project%2Fdata-template-22.8.3.zip/content"
+   },
+   {
+    "version": "22.8.2",
+    "title": "metapsy-project/data-template: Version 22.8.2",
+    "released": "2022-06-25",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6735238",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.2",
+    "zip": "https://zenodo.org/api/records/6735238/files/metapsy-project%2Fdata-template-22.8.2.zip/content"
+   },
+   {
+    "version": "22.8.1",
+    "title": "metapsy-project/data-template: Version 22.8.1",
+    "released": "2022-06-16",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6654477",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.1",
+    "zip": "https://zenodo.org/api/records/6654477/files/metapsy-project%2Fdata-template-22.8.1.zip/content"
+   },
+   {
+    "version": "22.8.0",
+    "title": "metapsy-project/data-template: Version 22.8.0",
+    "released": "2022-06-16",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6654206",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.8.0",
+    "zip": "https://zenodo.org/api/records/6654206/files/metapsy-project%2Fdata-template-22.8.0.zip/content"
+   },
+   {
+    "version": "22.7.0",
+    "title": "metapsy-project/data-template: Version 22.7.0",
+    "released": "2022-06-16",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6654130",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.7.0",
+    "zip": "https://zenodo.org/api/records/6654130/files/metapsy-project%2Fdata-template-22.7.0.zip/content"
+   },
+   {
+    "version": "22.6.0",
+    "title": "metapsy-project/data-template: Version 22.6.0",
+    "released": "2022-06-16",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6654059",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.6.0",
+    "zip": "https://zenodo.org/api/records/6654059/files/metapsy-project%2Fdata-template-22.6.0.zip/content"
+   },
+   {
+    "version": "22.5-1",
+    "title": "metapsy-project/data-template: Version 22.5-1",
+    "released": "2022-06-15",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6646504",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.5-1",
+    "zip": "https://zenodo.org/api/records/6646504/files/metapsy-project%2Fdata-template-22.5-1.zip/content"
+   },
+   {
+    "version": "22.5",
+    "title": "metapsy-project/data-template: Version 22.5",
+    "released": "2022-06-07",
+    "lastSearch": "1978-06-06",
+    "studies": 542,
+    "doi": "10.5281/zenodo.6619169",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.5",
+    "zip": "https://zenodo.org/api/records/6619169/files/metapsy-project%2Fdata-template-22.5.zip/content"
+   },
+   {
+    "version": "22.4",
+    "title": "metapsy-project/data-template: Version 22.4",
+    "released": "2022-06-06",
+    "lastSearch": "1978-06-06",
+    "studies": null,
+    "doi": "10.5281/zenodo.6618108",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.4",
+    "zip": "https://zenodo.org/api/records/6618108/files/metapsy-project%2Fdata-template-22.4.zip/content"
+   },
+   {
+    "version": "22.3",
+    "title": "metapsy-project/data-template: Version 22.3",
+    "released": "2022-06-06",
+    "lastSearch": "1978-06-06",
+    "studies": null,
+    "doi": "10.5281/zenodo.6618078",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.3",
+    "zip": "https://zenodo.org/api/records/6618078/files/metapsy-project%2Fdata-template-22.3.zip/content"
+   },
+   {
+    "version": "22.2",
+    "title": "metapsy-project/data-template: Version 22.2",
+    "released": "2022-06-06",
+    "lastSearch": "2022-06-06",
+    "studies": null,
+    "doi": "10.5281/zenodo.6617816",
+    "authors": [],
+    "github": "https://github.com/metapsy-project/data-template/tree/22.2",
+    "zip": "https://zenodo.org/api/records/6617816/files/metapsy-project%2Fdata-template-22.2.zip/content"
+   }
+  ]
+ },
+ {
+  "shorthand": "total-response",
+  "name": "Mental Health: Response Rates of Psychotherapies",
+  "documentation": "https://docs.metapsy.org/databases/total-response/",
+  "doi": "10.5281/zenodo.8408317",
+  "versions": [
+   {
+    "version": "23.0.1",
+    "title": "metapsy-project/data-total-response: Version 23.0.1",
+    "released": "2023-10-04",
+    "lastSearch": "2023-01-01",
+    "studies": 437,
+    "doi": "10.5281/zenodo.8408318",
+    "authors": [
+     "Pim Cuijpers"
+    ],
+    "github": "https://github.com/metapsy-project/data-total-response/tree/23.0.1",
+    "zip": "https://zenodo.org/api/records/8408318/files/metapsy-project%2Fdata-total-response-23.0.1.zip/content"
+   }
+  ]
+ }
+]

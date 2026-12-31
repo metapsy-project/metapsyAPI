@@ -1,0 +1,26 @@
+# Picks up newly released database versions and commits them to data/; the
+# commit makes Netlify publish them. Runs every night, or by hand on GitHub
+# (Actions > Sync databases > Run workflow).
+name: Sync databases
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm run sync
+      - run: npm test
+      - run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Add newly released database versions"
+          git push
