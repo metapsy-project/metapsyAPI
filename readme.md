@@ -19,6 +19,10 @@ There are two versions of the API:
 - **v2** returns numbers as numbers, and can filter rows, select columns and export CSV.
 - **v1** keeps the format of the first API (2022) for existing scripts: decimal commas stay text, missing values are left out, and every metadata field is a list.
 
+## Addresses
+
+The API runs at `https://api.metapsy.dev`, on the Netlify site `radiant-capybara-4bf2e0`. `api.metapsy.org` will follow; until then, it leads to the first API (see below).
+
 ## After a database release
 
 Refresh the documentation as usual. The API reads the same Zenodo snapshot (`docs.metapsy.org/data/zenodo.json`) every night and publishes new versions by itself. To do it at once, run the workflow *Sync databases* on GitHub, or:
@@ -42,4 +46,4 @@ Then open <http://localhost:8787/v2/list_data>.
 
 ## The first API
 
-`api/` and `dockerfile` hold the plumber API that ran on a DigitalOcean server. They can be deleted once `api.metapsy.org` points to Netlify.
+`api/` and `dockerfile` hold the plumber API, which still runs on a DigitalOcean server at `api.metapsy.org`. They can be deleted once that address also points to Netlify.

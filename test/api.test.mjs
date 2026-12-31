@@ -8,7 +8,7 @@ import { compareVersions } from "../src/versions.mjs";
 
 const DATA = new URL("../data", import.meta.url).pathname;
 const api = createApi(DATA);
-const call = (path, init) => api(new Request(`https://api.metapsy.org${path}`, init));
+const call = (path, init) => api(new Request(`https://api.metapsy.dev${path}`, init));
 const json = async (path) => {
   const res = call(path);
   return { status: res.status, body: await res.json() };

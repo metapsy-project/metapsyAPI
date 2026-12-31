@@ -14,7 +14,7 @@
   },
   "servers": [
     {
-      "url": "https://api.metapsy.org"
+      "url": "https://api.metapsy.dev"
     }
   ],
   "paths": {
